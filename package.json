@@ -1,11 +1,14 @@
 {
   "name": "web-2-react-test",
+  "homepage": "https://72510043-eng.github.io/web2/",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "vite",
     "start": "vite",
     "build": "vite build",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist",
     "preview": "vite preview"
   },
   "dependencies": {
